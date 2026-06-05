@@ -1,0 +1,6 @@
+{
+  "name": "LA CONGOLAISE Foods Enligne",
+  "description": "Une superbe boutique en ligne proposant des spécialités authentiques congolaises livrées directement chez vous en RDC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
